@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120">
+  <!-- KodaiGuide — Kurinji Pin. Map pin, kurinji flower as negative space. -->
+  <defs>
+    <mask id="cut">
+      <rect width="120" height="120" fill="#fff"/>
+      <!-- kurinji flower: 5 petals cut out of the pin -->
+      <g transform="translate(60,52)">
+        <g id="p"><ellipse cx="0" cy="-15" rx="7.4" ry="14" fill="#000"/></g>
+        <use href="#p" transform="rotate(72)"/>
+        <use href="#p" transform="rotate(144)"/>
+        <use href="#p" transform="rotate(216)"/>
+        <use href="#p" transform="rotate(288)"/>
+      </g>
+    </mask>
+  </defs>
+  <!-- pin body -->
+  <path d="M60 6C35.7 6 16 25.2 16 49.4 16 82 60 114 60 114S104 82 104 49.4C104 25.2 84.3 6 60 6Z"
+        fill="#0E7C66" mask="url(#cut)"/>
+  <!-- flower centre -->
+  <circle cx="60" cy="52" r="7.5" fill="#FFB246"/>
+</svg>
