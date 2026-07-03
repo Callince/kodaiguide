@@ -70,11 +70,6 @@ export default function Home() {
       <TopBar trip={false} />
       <div className="wrap">
         <section className="hero">
-          <div className="sprigs" aria-hidden="true">
-            <img className="wm" src="/kurinji.webp" alt="" />
-            {[['6%', '15s', '0s'], ['22%', '18s', '4s'], ['38%', '13s', '8s'], ['51%', '20s', '2s'], ['12%', '16s', '11s']].map(([l, d, dl], i) =>
-              <i key={i} className="petal" style={{ left: l, '--d': d, '--dl': dl }} />)}
-          </div>
           <div>
             <small className="kick">The land of the Neelakurinji</small>
             <h1>Everything Kodaikanal,<br /><em>in one app.</em></h1>
